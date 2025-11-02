@@ -1,0 +1,362 @@
+[
+  {
+    "question": "Two Sum",
+    "link": "https://leetcode.com/problems/two-sum",
+    "difficulty": "Easy",
+    "topic": "Array",
+    "subtopic": "Two Pointers",
+    "companies": ["Amazon", "Google"],
+    "tags": ["HashMap"]
+  },
+  {
+    "question": "Longest Substring Without Repeating Characters",
+    "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+    "difficulty": "Medium",
+    "topic": "String",
+    "subtopic": "Sliding Window",
+    "companies": ["Amazon", "Google", "Adobe"],
+    "tags": ["HashSet", "Sliding Window"]
+  },
+  {
+    "question": "Merge Intervals",
+    "link": "https://leetcode.com/problems/merge-intervals",
+    "difficulty": "Medium",
+    "topic": "Array",
+    "subtopic": "Sorting",
+    "companies": ["Facebook", "Amazon", "Apple"],
+    "tags": ["Sorting", "Greedy"]
+  },
+  {
+    "question": "Valid Parentheses",
+    "link": "https://leetcode.com/problems/valid-parentheses",
+    "difficulty": "Easy",
+    "topic": "Stack",
+    "subtopic": "Bracket Matching",
+    "companies": ["Amazon", "Microsoft"],
+    "tags": ["Stack"]
+  },
+  {
+    "question": "Search in Rotated Sorted Array",
+    "link": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "subtopic": "Modified Binary Search",
+    "companies": ["Google", "Facebook"],
+    "tags": ["Binary Search"]
+  },
+  {
+    "question": "Maximum Subarray",
+    "link": "https://leetcode.com/problems/maximum-subarray",
+    "difficulty": "Medium",
+    "topic": "Array",
+    "subtopic": "Kadane's Algorithm",
+    "companies": ["Amazon", "Microsoft"],
+    "tags": ["Dynamic Programming"]
+  },
+  {
+    "question": "Climbing Stairs",
+    "link": "https://leetcode.com/problems/climbing-stairs",
+    "difficulty": "Easy",
+    "topic": "Dynamic Programming",
+    "subtopic": "Fibonacci",
+    "companies": ["Adobe", "Amazon"],
+    "tags": ["DP"]
+  },
+  {
+    "question": "Binary Tree Level Order Traversal",
+    "link": "https://leetcode.com/problems/binary-tree-level-order-traversal",
+    "difficulty": "Medium",
+    "topic": "Tree",
+    "subtopic": "BFS",
+    "companies": ["Google", "Amazon"],
+    "tags": ["Queue", "BFS"]
+  },
+  {
+    "question": "Detect Cycle in a Linked List",
+    "link": "https://leetcode.com/problems/linked-list-cycle",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "subtopic": "Two Pointers",
+    "companies": ["Amazon", "Bloomberg"],
+    "tags": ["Floyd's Cycle"]
+  },
+  {
+    "question": "Median of Two Sorted Arrays",
+    "link": "https://leetcode.com/problems/median-of-two-sorted-arrays",
+    "difficulty": "Hard",
+    "topic": "Array",
+    "subtopic": "Binary Search",
+    "companies": ["Google", "Facebook", "Amazon"],
+    "tags": ["Divide and Conquer", "Binary Search"]
+  },
+  {
+    "question": "Word Break",
+    "link": "https://leetcode.com/problems/word-break",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "subtopic": "String DP",
+    "companies": ["Facebook", "Amazon"],
+    "tags": ["DP", "HashSet"]
+  },
+  {
+    "question": "Top K Frequent Elements",
+    "link": "https://leetcode.com/problems/top-k-frequent-elements",
+    "difficulty": "Medium",
+    "topic": "Heap",
+    "subtopic": "Priority Queue",
+    "companies": ["Amazon", "Google"],
+    "tags": ["Heap", "HashMap"]
+  },
+  {
+    "question": "Course Schedule",
+    "link": "https://leetcode.com/problems/course-schedule",
+    "difficulty": "Medium",
+    "topic": "Graph",
+    "subtopic": "Topological Sort",
+    "companies": ["Google", "Facebook"],
+    "tags": ["DFS", "Cycle Detection"]
+  },
+  {
+    "question": "Implement Trie (Prefix Tree)",
+    "link": "https://leetcode.com/problems/implement-trie-prefix-tree",
+    "difficulty": "Medium",
+    "topic": "Trie",
+    "subtopic": "Prefix Tree",
+    "companies": ["Amazon", "Microsoft"],
+    "tags": ["Trie"]
+  },
+  {
+    "question": "Lowest Common Ancestor of a Binary Tree",
+    "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree",
+    "difficulty": "Medium",
+    "topic": "Tree",
+    "subtopic": "Recursion",
+    "companies": ["Amazon", "Google"],
+    "tags": ["Tree", "Recursion"]
+  },
+  {
+    "question": "Rotate Image",
+    "link": "https://leetcode.com/problems/rotate-image",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "subtopic": "In-place Rotation",
+    "companies": ["Amazon", "Apple"],
+    "tags": ["Matrix", "Simulation"]
+  },
+  {
+    "question": "Reverse Linked List",
+    "link": "https://leetcode.com/problems/reverse-linked-list",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "subtopic": "Two Pointers",
+    "companies": ["Amazon", "Microsoft"],
+    "tags": ["Linked List"]
+  },
+  {
+    "question": "LRU Cache",
+    "link": "https://leetcode.com/problems/lru-cache",
+    "difficulty": "Medium",
+    "topic": "Design",
+    "subtopic": "Cache",
+    "companies": ["Amazon", "Google"],
+    "tags": ["LinkedHashMap", "Design"]
+  },
+  {
+    "question": "Serialize and Deserialize Binary Tree",
+    "link": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
+    "difficulty": "Hard",
+    "topic": "Tree",
+    "subtopic": "BFS/DFS",
+    "companies": ["Amazon", "Facebook"],
+    "tags": ["Serialization", "Recursion"]
+  },
+  {
+    "question": "N-Queens",
+    "link": "https://leetcode.com/problems/n-queens",
+    "difficulty": "Hard",
+    "topic": "Backtracking",
+    "subtopic": "Recursion",
+    "companies": ["Microsoft", "Amazon"],
+    "tags": ["Backtracking"]
+  },
+  {
+    "question": "Kth Largest Element in an Array",
+    "link": "https://leetcode.com/problems/kth-largest-element-in-an-array",
+    "difficulty": "Medium",
+    "topic": "Heap",
+    "subtopic": "Priority Queue",
+    "companies": ["Amazon", "Microsoft"],
+    "tags": ["Heap", "QuickSelect"]
+  },
+  {
+    "question": "Combination Sum",
+    "link": "https://leetcode.com/problems/combination-sum",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "subtopic": "Recursion",
+    "companies": ["Amazon", "Facebook"],
+    "tags": ["Backtracking", "DFS"]
+  },
+  {
+    "question": "Subsets",
+    "link": "https://leetcode.com/problems/subsets",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "subtopic": "Power Set",
+    "companies": ["Google", "Amazon"],
+    "tags": ["Backtracking", "Bit Manipulation"]
+  },
+  {
+    "question": "Linked List Cycle II",
+    "link": "https://leetcode.com/problems/linked-list-cycle-ii",
+    "difficulty": "Medium",
+    "topic": "Linked List",
+    "subtopic": "Floyd’s Cycle",
+    "companies": ["Bloomberg", "Amazon"],
+    "tags": ["Two Pointers"]
+  },
+  {
+    "question": "Merge k Sorted Lists",
+    "link": "https://leetcode.com/problems/merge-k-sorted-lists",
+    "difficulty": "Hard",
+    "topic": "Linked List",
+    "subtopic": "Heap",
+    "companies": ["Amazon", "Google"],
+    "tags": ["Heap", "Divide and Conquer"]
+  },
+  {
+    "question": "Sudoku Solver",
+    "link": "https://leetcode.com/problems/sudoku-solver",
+    "difficulty": "Hard",
+    "topic": "Backtracking",
+    "subtopic": "Constraint Propagation",
+    "companies": ["Google", "Facebook"],
+    "tags": ["Backtracking"]
+  },
+  {
+    "question": "Minimum Window Substring",
+    "link": "https://leetcode.com/problems/minimum-window-substring",
+    "difficulty": "Hard",
+    "topic": "String",
+    "subtopic": "Sliding Window",
+    "companies": ["Amazon", "Facebook"],
+    "tags": ["Sliding Window", "HashMap"]
+  },
+  {
+    "question": "Alien Dictionary",
+    "link": "https://leetcode.com/problems/alien-dictionary",
+    "difficulty": "Hard",
+    "topic": "Graph",
+    "subtopic": "Topological Sort",
+    "companies": ["Facebook", "Amazon"],
+    "tags": ["Graph", "Topological Sort"]
+  },
+  {
+    "question": "Clone Graph",
+    "link": "https://leetcode.com/problems/clone-graph",
+    "difficulty": "Medium",
+    "topic": "Graph",
+    "subtopic": "DFS",
+    "companies": ["Amazon", "Google"],
+    "tags": ["DFS", "HashMap"]
+  },
+  {
+    "question": "Evaluate Reverse Polish Notation",
+    "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation",
+    "difficulty": "Medium",
+    "topic": "Stack",
+    "subtopic": "Expression Evaluation",
+    "companies": ["Facebook", "Amazon"],
+    "tags": ["Stack"]
+  },
+  {
+    "question": "Minimum Path Sum",
+    "link": "https://leetcode.com/problems/minimum-path-sum",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "subtopic": "2D Grid DP",
+    "companies": ["Amazon", "Google"],
+    "tags": ["DP"]
+  },
+  {
+    "question": "Trapping Rain Water",
+    "link": "https://leetcode.com/problems/trapping-rain-water",
+    "difficulty": "Hard",
+    "topic": "Array",
+    "subtopic": "Two Pointers",
+    "companies": ["Amazon", "Facebook"],
+    "tags": ["Two Pointers", "Stack"]
+  },
+  {
+    "question": "Find All Anagrams in a String",
+    "link": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
+    "difficulty": "Medium",
+    "topic": "String",
+    "subtopic": "Sliding Window",
+    "companies": ["Amazon", "Adobe"],
+    "tags": ["Sliding Window", "HashMap"]
+  },
+  {
+    "question": "Find the Duplicate Number",
+    "link": "https://leetcode.com/problems/find-the-duplicate-number",
+    "difficulty": "Medium",
+    "topic": "Array",
+    "subtopic": "Floyd’s Cycle",
+    "companies": ["Amazon", "Google"],
+    "tags": ["Binary Search", "Two Pointers"]
+  },
+  {
+    "question": "Task Scheduler",
+    "link": "https://leetcode.com/problems/task-scheduler",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "subtopic": "Sorting",
+    "companies": ["Amazon", "Microsoft"],
+    "tags": ["Greedy", "Heap"]
+  },
+  {
+    "question": "Top K Frequent Words",
+    "link": "https://leetcode.com/problems/top-k-frequent-words",
+    "difficulty": "Medium",
+    "topic": "Heap",
+    "subtopic": "Priority Queue",
+    "companies": ["Amazon", "Google"],
+    "tags": ["Heap", "Trie"]
+  },
+  {
+    "question": "Sliding Window Maximum",
+    "link": "https://leetcode.com/problems/sliding-window-maximum",
+    "difficulty": "Hard",
+    "topic": "Deque",
+    "subtopic": "Sliding Window",
+    "companies": ["Amazon", "Facebook"],
+    "tags": ["Deque", "Monotonic Queue"]
+  },
+  {
+    "question": "Count of Smaller Numbers After Self",
+    "link": "https://leetcode.com/problems/count-of-smaller-numbers-after-self",
+    "difficulty": "Hard",
+    "topic": "Binary Search",
+    "subtopic": "Merge Sort",
+    "companies": ["Amazon", "Google"],
+    "tags": ["Segment Tree", "BST"]
+  },
+  {
+    "question": "Palindrome Partitioning",
+    "link": "https://leetcode.com/problems/palindrome-partitioning",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "subtopic": "Recursion",
+    "companies": ["Google", "Amazon"],
+    "tags": ["Backtracking", "DP"]
+  },
+  {
+    "question": "Regular Expression Matching",
+    "link": "https://leetcode.com/problems/regular-expression-matching",
+    "difficulty": "Hard",
+    "topic": "Dynamic Programming",
+    "subtopic": "Regex",
+    "companies": ["Google", "Facebook"],
+    "tags": ["DP", "Recursion"]
+  }
+]
